@@ -8,10 +8,12 @@ O foco é praticar Java, fortalecer a lógica de programação e desenvolver hab
 
 ## Conteúdos praticados
 
-- Estrutura de repetição `for`;
-- Estrutura de repetição `while`;
+- Estruturas condicionais (if e else);
+- Estrutura de repetição for;
+- Estrutura de repetição while;
 - Variáveis e tipos de dados;
-- Entrada e saída de dados.
+- Entrada e saída de dados;
+- Resolução de problemas com programação.
 
 ## Objetivo
 
